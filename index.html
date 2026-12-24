@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="COCO FASHION — cataloghi uomo, donna, borse, scarpe, orologi, occhiali e gioielli.">
+  <title>COCO FASHION</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="COCO FASHION home"><span class="brand-mark">C</span><span>COCO <b>FASHION</b></span></a>
+    <button id="installBtn" class="install-btn" hidden>Installa app</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">IL TUO CATALOGO, IN UN SOLO POSTO</p>
+      <h1>COCO <span>FASHION</span></h1>
+      <p class="hero-copy">Esplora le collezioni e apri i cataloghi direttamente da questa applicazione.</p>
+      <div class="hero-actions">
+        <a class="primary" href="#cataloghi">Esplora cataloghi <span>↘</span></a>
+        <span class="small-note">Uomo · Donna · Accessori</span>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="cataloghi">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELEZIONE COCO</p><h2>I cataloghi</h2></div>
+        <span class="count">09 CATEGORIE</span>
+      </div>
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </section>
+
+    <section class="viewer-section" id="viewerSection" hidden>
+      <div class="viewer-heading">
+        <div><p class="eyebrow">CATALOGO SELEZIONATO</p><h2 id="viewerTitle">Catalogo</h2></div>
+        <div class="viewer-actions">
+          <a id="openExternal" class="outline" href="#" target="_blank" rel="noopener noreferrer">Apri nel browser ↗</a>
+          <button id="closeViewer" class="close-btn" aria-label="Chiudi catalogo">✕</button>
+        </div>
+      </div>
+      <div class="frame-wrap">
+        <iframe id="catalogFrame" title="Catalogo COCO FASHION" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        <div class="frame-help" id="frameHelp">
+          <strong>Il catalogo non si carica qui?</strong>
+          <span>Alcuni siti esterni impediscono l'apertura incorporata. Usa “Apri nel browser” per visualizzarlo.</span>
+          <a id="fallbackLink" href="#" target="_blank" rel="noopener noreferrer">Apri catalogo in una nuova scheda ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">COCO FASHION</div>
+    <p>Cataloghi esterni collegati. Gli ordini, i prezzi, la disponibilità e le condizioni sono gestiti dai rispettivi venditori.</p>
+    <p class="copyright">© <span id="year"></span> COCO FASHION</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
